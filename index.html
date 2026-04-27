@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reindirizzamento WhatsApp</title>
+
+  <script>
+    const phoneNumber = "393520168828";
+    const message = "Ciaoo, vorrei avere maggiori informazioni sui party in spa da 45 euro a persona, la promo attiva";
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+    setTimeout(() => {
+      window.location.href = whatsappUrl;
+    }, 100);
+  </script>
+</head>
+
+<body>
+  <h2>Ti stiamo reindirizzando su WhatsApp...</h2>
+  <p>Se non vieni reindirizzato automaticamente, clicca qui:</p>
+  <a id="whatsapp-link" href="#">Apri WhatsApp</a>
+
+  <script>
+    document.getElementById("whatsapp-link").href = whatsappUrl;
+  </script>
+</body>
+</html>
